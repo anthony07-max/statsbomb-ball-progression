@@ -1,0 +1,148 @@
+match_id,date,home,away,home_score,away_score,stage,tournament
+3857276,2022-12-01,Canada,Morocco,1,2,Group Stage,World Cup 2022
+3857271,2022-11-21,England,Iran,6,2,Group Stage,World Cup 2022
+3857296,2022-12-01,Croatia,Belgium,0,0,Group Stage,World Cup 2022
+3857274,2022-11-25,Netherlands,Ecuador,1,1,Group Stage,World Cup 2022
+3857255,2022-12-01,Japan,Spain,2,1,Group Stage,World Cup 2022
+3857272,2022-11-25,England,United States,0,0,Group Stage,World Cup 2022
+3857278,2022-11-29,Iran,United States,0,1,Group Stage,World Cup 2022
+3857277,2022-11-23,Morocco,Croatia,0,0,Group Stage,World Cup 2022
+3857273,2022-11-25,Wales,Iran,0,2,Group Stage,World Cup 2022
+3857275,2022-11-30,Tunisia,France,1,0,Group Stage,World Cup 2022
+3857261,2022-11-29,Wales,England,0,3,Group Stage,World Cup 2022
+3857290,2022-11-24,Switzerland,Cameroon,1,0,Group Stage,World Cup 2022
+3857298,2022-11-24,Portugal,Ghana,3,2,Group Stage,World Cup 2022
+3857285,2022-11-21,Senegal,Netherlands,0,2,Group Stage,World Cup 2022
+3857282,2022-11-21,United States,Wales,1,1,Group Stage,World Cup 2022
+3857297,2022-11-26,Poland,Saudi Arabia,2,0,Group Stage,World Cup 2022
+3857294,2022-11-29,Netherlands,Qatar,2,0,Group Stage,World Cup 2022
+3857266,2022-11-26,France,Denmark,2,1,Group Stage,World Cup 2022
+3857284,2022-11-23,Germany,Japan,1,2,Group Stage,World Cup 2022
+3857254,2022-11-22,Denmark,Tunisia,0,0,Group Stage,World Cup 2022
+3857265,2022-11-22,Mexico,Poland,0,0,Group Stage,World Cup 2022
+3857301,2022-11-25,Qatar,Senegal,1,3,Group Stage,World Cup 2022
+3857268,2022-11-23,Belgium,Canada,1,0,Group Stage,World Cup 2022
+3857269,2022-11-28,Brazil,Switzerland,1,0,Group Stage,World Cup 2022
+3869321,2022-12-09,Netherlands,Argentina,2,2,Quarter-finals,World Cup 2022
+3857292,2022-12-01,Costa Rica,Germany,2,4,Group Stage,World Cup 2022
+3857295,2022-11-27,Japan,Costa Rica,0,1,Group Stage,World Cup 2022
+3869685,2022-12-18,Argentina,France,3,3,Final,World Cup 2022
+3869684,2022-12-17,Croatia,Morocco,2,1,3rd Place Final,World Cup 2022
+3857256,2022-12-02,Serbia,Switzerland,2,3,Group Stage,World Cup 2022
+3869151,2022-12-03,Argentina,Australia,2,1,Round of 16,World Cup 2022
+3857257,2022-11-30,Australia,Denmark,1,0,Group Stage,World Cup 2022
+3857258,2022-11-24,Brazil,Serbia,2,0,Group Stage,World Cup 2022
+3857288,2022-11-26,Tunisia,Australia,0,1,Group Stage,World Cup 2022
+3857267,2022-11-29,Ecuador,Senegal,1,2,Group Stage,World Cup 2022
+3857287,2022-11-24,Uruguay,South Korea,0,0,Group Stage,World Cup 2022
+3869486,2022-12-10,Morocco,Portugal,1,0,Quarter-finals,World Cup 2022
+3857260,2022-11-30,Saudi Arabia,Mexico,1,2,Group Stage,World Cup 2022
+3857264,2022-11-30,Poland,Argentina,0,2,Group Stage,World Cup 2022
+3857289,2022-11-26,Argentina,Mexico,2,0,Group Stage,World Cup 2022
+3869254,2022-12-06,Portugal,Switzerland,6,1,Round of 16,World Cup 2022
+3869118,2022-12-04,England,Senegal,3,0,Round of 16,World Cup 2022
+3869519,2022-12-13,Argentina,Croatia,3,0,Semi-finals,World Cup 2022
+3869354,2022-12-10,England,France,1,2,Quarter-finals,World Cup 2022
+3869552,2022-12-14,France,Morocco,2,0,Semi-finals,World Cup 2022
+3869420,2022-12-09,Croatia,Brazil,1,1,Quarter-finals,World Cup 2022
+3869220,2022-12-06,Morocco,Spain,0,0,Round of 16,World Cup 2022
+3869219,2022-12-05,Japan,Croatia,1,1,Round of 16,World Cup 2022
+3869253,2022-12-05,Brazil,South Korea,4,1,Round of 16,World Cup 2022
+3869152,2022-12-04,France,Poland,3,1,Round of 16,World Cup 2022
+3869117,2022-12-03,Netherlands,United States,3,1,Round of 16,World Cup 2022
+3857270,2022-11-28,Portugal,Uruguay,2,0,Group Stage,World Cup 2022
+3857263,2022-11-27,Spain,Germany,1,1,Group Stage,World Cup 2022
+3857259,2022-11-28,Cameroon,Serbia,3,3,Group Stage,World Cup 2022
+3857283,2022-11-27,Belgium,Morocco,0,2,Group Stage,World Cup 2022
+3857286,2022-11-20,Qatar,Ecuador,0,2,Group Stage,World Cup 2022
+3857300,2022-11-22,Argentina,Saudi Arabia,1,2,Group Stage,World Cup 2022
+3857299,2022-11-28,South Korea,Ghana,2,3,Group Stage,World Cup 2022
+3857293,2022-12-02,Ghana,Uruguay,0,2,Group Stage,World Cup 2022
+3857291,2022-11-23,Spain,Costa Rica,7,0,Group Stage,World Cup 2022
+3857281,2022-11-27,Croatia,Canada,4,1,Group Stage,World Cup 2022
+3857280,2022-12-02,Cameroon,Brazil,1,0,Group Stage,World Cup 2022
+3857279,2022-11-22,France,Australia,4,1,Group Stage,World Cup 2022
+3857262,2022-12-02,South Korea,Portugal,2,1,Group Stage,World Cup 2022
+3930166,2024-06-18,Portugal,Czech Republic,2,1,Group Stage,Euro 2024
+3930159,2024-06-15,Hungary,Switzerland,1,3,Group Stage,Euro 2024
+3930163,2024-06-16,Serbia,England,0,1,Group Stage,Euro 2024
+3930181,2024-06-25,England,Slovenia,0,0,Group Stage,Euro 2024
+3930178,2024-06-24,Croatia,Italy,1,1,Group Stage,Euro 2024
+3930160,2024-06-15,Spain,Croatia,3,0,Group Stage,Euro 2024
+3930170,2024-06-20,Slovenia,Serbia,1,1,Group Stage,Euro 2024
+3938643,2024-06-25,France,Poland,1,1,Group Stage,Euro 2024
+3938641,2024-06-21,Poland,Austria,1,3,Group Stage,Euro 2024
+3938642,2024-06-22,Georgia,Czech Republic,1,1,Group Stage,Euro 2024
+3938639,2024-06-18,Turkey,Georgia,3,1,Group Stage,Euro 2024
+3938638,2024-06-17,Romania,Ukraine,3,0,Group Stage,Euro 2024
+3938640,2024-06-21,Slovakia,Ukraine,1,2,Group Stage,Euro 2024
+3938637,2024-06-16,Poland,Netherlands,1,2,Group Stage,Euro 2024
+3938644,2024-06-26,Georgia,Portugal,2,0,Group Stage,Euro 2024
+3941019,2024-07-01,France,Belgium,1,0,Round of 16,Euro 2024
+3942227,2024-07-06,England,Switzerland,1,1,Quarter-finals,Euro 2024
+3930174,2024-06-22,Turkey,Portugal,0,3,Group Stage,Euro 2024
+3930162,2024-06-16,Slovenia,Denmark,1,1,Group Stage,Euro 2024
+3930176,2024-06-23,Switzerland,Germany,1,1,Group Stage,Euro 2024
+3930169,2024-06-19,Scotland,Switzerland,1,1,Group Stage,Euro 2024
+3942819,2024-07-10,Netherlands,England,1,2,Semi-finals,Euro 2024
+3943043,2024-07-14,Spain,England,2,1,Final,Euro 2024
+3942752,2024-07-09,Spain,France,2,1,Semi-finals,Euro 2024
+3942382,2024-07-06,Netherlands,Turkey,2,1,Quarter-finals,Euro 2024
+3942349,2024-07-05,Portugal,France,0,0,Quarter-finals,Euro 2024
+3930180,2024-06-25,Netherlands,Austria,2,3,Group Stage,Euro 2024
+3930171,2024-06-20,Denmark,England,1,1,Group Stage,Euro 2024
+3942226,2024-07-05,Spain,Germany,2,1,Quarter-finals,Euro 2024
+3938645,2024-06-26,Ukraine,Belgium,0,0,Group Stage,Euro 2024
+3930184,2024-06-26,Czech Republic,Turkey,1,2,Group Stage,Euro 2024
+3941022,2024-07-02,Austria,Turkey,1,2,Round of 16,Euro 2024
+3941021,2024-07-02,Romania,Netherlands,0,3,Round of 16,Euro 2024
+3941020,2024-07-01,Portugal,Slovenia,0,0,Round of 16,Euro 2024
+3941018,2024-06-30,Spain,Georgia,4,1,Round of 16,Euro 2024
+3941017,2024-06-30,England,Slovakia,2,1,Round of 16,Euro 2024
+3930182,2024-06-25,Denmark,Serbia,0,0,Group Stage,Euro 2024
+3930179,2024-06-24,Albania,Spain,0,1,Group Stage,Euro 2024
+3940983,2024-06-29,Germany,Denmark,2,0,Round of 16,Euro 2024
+3940878,2024-06-29,Switzerland,Italy,2,0,Round of 16,Euro 2024
+3930177,2024-06-23,Scotland,Hungary,0,1,Group Stage,Euro 2024
+3930173,2024-06-21,Netherlands,France,0,0,Group Stage,Euro 2024
+3930172,2024-06-20,Spain,Italy,1,0,Group Stage,Euro 2024
+3930167,2024-06-19,Croatia,Albania,2,2,Group Stage,Euro 2024
+3930168,2024-06-19,Germany,Hungary,2,0,Group Stage,Euro 2024
+3930165,2024-06-17,Austria,France,0,1,Group Stage,Euro 2024
+3930164,2024-06-17,Belgium,Slovakia,0,1,Group Stage,Euro 2024
+3930161,2024-06-15,Italy,Albania,2,1,Group Stage,Euro 2024
+3930183,2024-06-26,Slovakia,Romania,1,1,Group Stage,Euro 2024
+3930175,2024-06-22,Belgium,Romania,2,0,Group Stage,Euro 2024
+3930158,2024-06-14,Germany,Scotland,5,1,Group Stage,Euro 2024
+3939991,2024-07-03,Brazil,Colombia,1,1,Group Stage,Copa America 2024
+3939987,2024-07-01,Jamaica,Venezuela,0,3,Group Stage,Copa America 2024
+3939982,2024-06-28,Uruguay,Bolivia,5,0,Group Stage,Copa America 2024
+3939970,2024-06-22,Peru,Chile,0,0,Group Stage,Copa America 2024
+3939980,2024-06-26,Ecuador,Jamaica,3,1,Group Stage,Copa America 2024
+3939977,2024-06-26,Chile,Argentina,0,1,Group Stage,Copa America 2024
+3939975,2024-06-24,Colombia,Paraguay,2,1,Group Stage,Copa America 2024
+3939974,2024-06-23,United States,Bolivia,2,0,Group Stage,Copa America 2024
+3939986,2024-06-30,Argentina,Peru,2,0,Group Stage,Copa America 2024
+3939971,2024-06-23,Mexico,Jamaica,1,0,Group Stage,Copa America 2024
+3939979,2024-06-27,Venezuela,Mexico,1,0,Group Stage,Copa America 2024
+3939988,2024-07-01,Mexico,Ecuador,0,0,Group Stage,Copa America 2024
+3939990,2024-07-02,United States,Uruguay,0,1,Group Stage,Copa America 2024
+3939983,2024-06-29,Paraguay,Brazil,1,4,Group Stage,Copa America 2024
+3939972,2024-06-22,Ecuador,Venezuela,1,2,Group Stage,Copa America 2024
+3939978,2024-06-25,Peru,Canada,0,1,Group Stage,Copa America 2024
+3939976,2024-06-25,Brazil,Costa Rica,0,0,Group Stage,Copa America 2024
+3939992,2024-07-03,Costa Rica,Paraguay,2,1,Group Stage,Copa America 2024
+3942416,2024-07-06,Colombia,Panama,5,0,Quarter-finals,Copa America 2024
+3943077,2024-07-15,Argentina,Colombia,1,0,Final,Copa America 2024
+3943076,2024-07-14,Canada,Uruguay,2,2,3rd Place Final,Copa America 2024
+3942852,2024-07-11,Uruguay,Colombia,0,1,Semi-finals,Copa America 2024
+3942785,2024-07-10,Argentina,Canada,2,0,Semi-finals,Copa America 2024
+3942415,2024-07-07,Uruguay,Brazil,0,0,Quarter-finals,Copa America 2024
+3939973,2024-06-24,Uruguay,Panama,3,1,Group Stage,Copa America 2024
+3942229,2024-07-06,Venezuela,Canada,1,1,Quarter-finals,Copa America 2024
+3942228,2024-07-05,Argentina,Ecuador,1,1,Quarter-finals,Copa America 2024
+3939985,2024-06-30,Canada,Chile,0,0,Group Stage,Copa America 2024
+3939984,2024-06-28,Colombia,Costa Rica,3,0,Group Stage,Copa America 2024
+3939981,2024-06-27,Panama,United States,2,1,Group Stage,Copa America 2024
+3939989,2024-07-02,Bolivia,Panama,1,3,Group Stage,Copa America 2024
+3939969,2024-06-21,Argentina,Canada,2,0,Group Stage,Copa America 2024
